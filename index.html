@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathanon Srimngkhol – Online Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a8a;--sky:#0284c7;--ink:#1e293b;--mute:#475569;--side:#f8fafc;--rule:#0284c7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e5e9f0;color:var(--ink);font:15px/1.7 Sarabun,system-ui,sans-serif}
+html[data-lang=th] [lang=en],html[data-lang=en] [lang=th]{display:none}
+.page{max-width:900px;margin:24px auto;background:#fff;box-shadow:0 2px 14px rgba(15,23,42,.15)}
+header{background:var(--navy);color:#fff;padding:26px 36px;display:flex;gap:24px;align-items:center;justify-content:space-between}
+header h1{font-size:26px;line-height:1.3;margin:0 0 6px}
+header .role{font-weight:700;color:#e0f2fe;margin:0 0 10px;font-size:15px}
+header .contact{font-size:13px;margin:0;color:#fff}
+header .contact a{color:#fff;text-decoration:none}
+header .contact i{font-style:normal;opacity:.6;margin:0 8px}
+.side{display:flex;flex-direction:column;align-items:center;gap:10px;flex:none}
+.photo{width:120px;height:120px;border-radius:50%;border:3px solid rgba(255,255,255,.5);overflow:hidden;cursor:pointer;background:#2b4aa3;padding:0;display:block}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.6);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:700 13px Sarabun,sans-serif;padding:3px 16px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.photo:focus-visible,.lang button:focus-visible{outline:3px solid #fde68a;outline-offset:2px}
+.hint{font-size:11px;color:#c7d7fe;margin:0}
+.cols{display:grid;grid-template-columns:34% 1fr;gap:0 0;padding:28px 0 0}
+.left{background:var(--side);padding:24px 18px;margin-left:36px;margin-bottom:36px;align-self:stretch}
+.right{padding:24px 36px 36px 30px}
+h2{margin:0 0 12px;font-size:16px;color:var(--navy);padding-bottom:6px;border-bottom:2px solid var(--sky)}
+section{margin-bottom:22px}
+.left section:last-child,.right section:last-child{margin-bottom:0}
+h3{margin:16px 0 2px;font-size:15.5px}
+.stack{color:var(--sky);font-style:italic;font-size:13px;margin:0 0 4px}
+ul{margin:4px 0 0;padding-left:18px}
+li{margin:2px 0;font-size:14px}
+li::marker{color:var(--sky)}
+.left p,.left dd{font-size:13.5px;color:var(--mute);margin:0 0 8px}
+.left p b{color:var(--ink)}
+dl{margin:0}dt{font-weight:700;font-size:13.5px;margin-top:10px}dd{margin:0}
+.avail{font-weight:700;color:var(--sky);font-size:14px}
+.when{font-weight:700}
+.chips{list-style:none;padding:0}
+.chips li{font-size:13.5px;color:var(--mute)}
+.chips li::before{content:"• ";color:var(--sky);font-weight:700}
+footer{text-align:center;color:#64748b;font-size:12px;padding:0 0 22px}
+@media (max-width:780px){.cols{grid-template-columns:1fr;padding:0}.left{margin:0}.right{padding:24px 22px}header{flex-direction:column-reverse;text-align:center;padding:22px}}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none}.lang,.hint{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div>
+    <h1><span lang="th">[นาย ณฐนนทน์ ศรีมงคล] &nbsp;|&nbsp; [Nathanon Srimngkhol]</span><span lang="en">[Nathanon Srimngkhol]</span></h1>
+    <p class="role"><span lang="th">นักศึกษาฝึกงาน / สหกิจศึกษา สาขาวิชาวิทยาการคอมพิวเตอร์ (Software Developer / Data Analyst Intern)</span><span lang="en">Computer Science Internship / Co-op Student (Software Developer / Data Analyst Intern)</span></p>
+    <p class="contact"><span lang="th">โทร</span><span lang="en">Tel</span>: [095-780-5289]<i>|</i><span lang="th">อีเมล</span><span lang="en">Email</span>: [nathanon.sril@rmutto.ac.th]<i>|</i>GitHub: github.com/[username]<i>|</i>LinkedIn: linkedin.com/in/[0957805289]</p>
+  </div>
+  <div class="side">
+    <button class="photo" id="photoBtn" type="button" aria-label="Profile photo – click to change"><img id="photo" alt="Nathanon Srimngkhol" src="kuy.png"></button>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-set="th" aria-pressed="true">TH</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+    <p class="hint"><span lang="th">คลิกที่รูปเพื่อเปลี่ยน</span><span lang="en">Click photo to change</span></p>
+  </div>
+</header>
+<div class="cols">
+<div class="left">
+<section>
+  <h2><span lang="th">ประวัติการศึกษา (EDUCATION)</span><span lang="en">EDUCATION</span></h2>
+  <p><b><span lang="th">มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก<br>วิทยาเขตบางพระ</span><span lang="en">Rajamangala University of Technology Tawan-ok<br>Bangphra Campus</span></b><br>
+  <span lang="th">วิทยาศาสตรบัณฑิต (วท.บ.)<br>สาขาวิชาวิทยาการคอมพิวเตอร์<br>คณะวิทยาศาสตร์และเทคโนโลยี</span><span lang="en">Bachelor of Science (B.Sc.)<br>Computer Science<br>Faculty of Science and Technology</span></p>
+  <ul>
+    <li><span lang="th">คาดว่าจะสำเร็จการศึกษา: 2570</span><span lang="en">Expected graduation: 2027</span></li>
+    <li><span lang="th">เกรดเฉลี่ยสะสม (GPAX): [3.XX]</span><span lang="en">Cumulative GPA (GPAX): [3.XX]</span></li>
+  </ul>
+  <p><b><span lang="th">รายวิชาที่เกี่ยวข้อง:</span><span lang="en">Relevant courses:</span></b> Software Engineering, Database Systems, Data Structures &amp; Algorithms, Computer Networks, Web Application Development</p>
+</section>
+<section>
+  <h2><span lang="th">ทักษะทางเทคนิค (SKILLS)</span><span lang="en">TECHNICAL SKILLS</span></h2>
+  <dl>
+    <dt><span lang="th">ภาษาโปรแกรม</span><span lang="en">Programming languages</span></dt><dd>C, PHP, JavaScript, Dart, Python, SQL</dd>
+    <dt><span lang="th">เว็บและเฟรมเวิร์ก</span><span lang="en">Web &amp; frameworks</span></dt><dd>HTML, CSS, JavaScript, PHP, Flutter</dd>
+    <dt><span lang="th">ฐานข้อมูลและคลาวด์</span><span lang="en">Databases &amp; cloud</span></dt><dd>MySQL, phpMyAdmin</dd>
+    <dt><span lang="th">เครื่องมือพัฒนา</span><span lang="en">Development tools</span></dt><dd>Visual Studio Code, Anaconda, Jupyter Notebook, Google Colab, XAMPP, Flutterlab, Dart, MIT App Inventor, Figma</dd>
+    <dt><span lang="th">การวิเคราะห์ข้อมูล</span><span lang="en">Data analysis</span></dt><dd>Data Preprocessing, Dataset Preparation, Image Processing, Machine Learning</dd>
+  </dl>
+  </section>
+<section><h2><span lang="th">ทักษะเสริมและภาษา</span><span lang="en">ADDITIONAL SKILLS &amp; LANGUAGES</span></h2>
+  <ul class="chips"><li>Generative AI</li><li>AI-Assisted Development</li><li>Graphic Design</li><li>Video Editing</li><li>UI/UX Design</li></ul>
+</section>
+</div>
+<div class="right">
+<section>
+  <h2><span lang="th">เป้าหมายการฝึกงาน (CAREER OBJECTIVE)</span><span lang="en">CAREER OBJECTIVE</span></h2>
+  <p><span lang="th">มุ่งหวังที่จะนำความรู้ด้านวิทยาการคอมพิวเตอร์และทักษะการเขียนโปรแกรมมาประยุกต์ใช้ในการพัฒนาซอฟต์แวร์และระบบสารสนเทศ มีความสนใจในการเรียนรู้เทคโนโลยีใหม่ การแก้ไขปัญหา และพัฒนาทักษะผ่านประสบการณ์การทำงานจริง ในตำแหน่ง Software Developer</span><span lang="en">Seeking to apply computer science knowledge and programming skills to the development of software and information systems. Eager to learn new technologies, solve problems, and develop skills through real-world work experience as a Software Developer.</span></p>
+  <p class="avail"><span lang="th">ช่วงเวลาที่พร้อมปฏิบัติงาน: [3 พ.ค. 70] (สหกิจศึกษา / ฝึกงานเต็มเวลา)</span><span lang="en">Available to start: [May 3, 2027] (Co-op / Full-time Internship)</span></p>
+</section>
+<section>
+  <h2><span lang="th">โครงงานและผลงานทางวิชาการ (PROJECTS)</span><span lang="en">PROJECTS</span></h2>
+
+  <h3>1. <span lang="th">เครื่องวัดอัตราการเต้นหัวใจและออกซิเจนในเลือด</span><span lang="en">Heart Rate and Blood Oxygen Monitor</span></h3>
+  <p class="stack">Hardware &amp; Tech Stack: ESP32, MAX30100 Pulse Oximeter Sensor, OLED Display, Jumper Wires</p>
+  <ul>
+    <li><span lang="th">พัฒนาระบบตรวจวัดอัตราการเต้นของหัวใจ (Heart Rate) และระดับความอิ่มตัวของออกซิเจนในเลือด (SpO₂) ด้วยเทคโนโลยี IoT</span><span lang="en">Built an IoT system to measure heart rate and blood oxygen saturation (SpO₂)</span></li>
+    <li><span lang="th">เชื่อมต่อเซนเซอร์ MAX30100 เข้ากับบอร์ด ESP32 เพื่อรับและประมวลผลข้อมูลจากการตรวจวัด</span><span lang="en">Connected the MAX30100 sensor to an ESP32 board to receive and process measurement data</span></li>
+    <li><span lang="th">ออกแบบการแสดงผลค่าที่ตรวจวัดได้ผ่านหน้าจอ OLED แบบเรียลไทม์</span><span lang="en">Designed a real-time display of measured values on an OLED screen</span></li>
+    <li><span lang="th">พัฒนาระบบส่งข้อมูลผลการตรวจวัดไปยัง Discord เพื่อให้สามารถติดตามข้อมูลผ่านโทรศัพท์มือถือได้</span><span lang="en">Sent measurement results to Discord so data can be monitored on a mobile phone</span></li>
+  </ul>
+
+  <h3>2. <span lang="th">ระบบบริหารจัดการคอนโดมิเนียม</span><span lang="en">Condominium Management System</span></h3>
+  <p class="stack">Tech Stack: PHP, MySQL, XAMPP, HTML, CSS, JavaScript</p>
+  <ul>
+    <li><span lang="th">วิเคราะห์ความต้องการและออกแบบระบบ พร้อมจัดทำ ER Diagram เพื่อกำหนดโครงสร้างฐานข้อมูลและความสัมพันธ์ระหว่างข้อมูล</span><span lang="en">Analyzed requirements and designed the system, with an ER Diagram to define the database structure and data relationships</span></li>
+    <li><span lang="th">พัฒนาเว็บแอปพลิเคชันที่มีระบบสมัครสมาชิกและเข้าสู่ระบบ (Authentication &amp; Login)</span><span lang="en">Built a web app with user registration and login (Authentication &amp; Login)</span></li>
+    <li><span lang="th">พัฒนาระบบจอง (Booking System) สำหรับจัดการคำขอจองและตรวจสอบข้อมูลการจอง</span><span lang="en">Built a Booking System to manage booking requests and verify booking information</span></li>
+    <li><span lang="th">พัฒนาระบบแจ้งเหตุและแจ้งปัญหาภายในคอนโดมิเนียม เพื่อให้ผู้ใช้งานสามารถส่งเรื่องแจ้งปัญหาผ่านเว็บไซต์</span><span lang="en">Built an incident and problem reporting system so users can submit issues through the website</span></li>
+    <li><span lang="th">ออกแบบส่วนติดต่อผู้ใช้งาน (User Interface) และจัดการข้อมูลผ่านฐานข้อมูลด้วย phpMyAdmin</span><span lang="en">Designed the User Interface and managed data via phpMyAdmin</span></li>
+    <li><span lang="th">ทดสอบและปรับปรุงการทำงานของระบบบน XAMPP</span><span lang="en">Tested and refined system operation on XAMPP</span></li>
+  </ul>
+
+  <h3>3. <span lang="th">Gold999 – แอปพลิเคชันจำลองแพลตฟอร์มคาสิโนออนไลน์เพื่อการศึกษา</span><span lang="en">Gold999 – Online Casino Platform Simulation App for Education</span></h3>
+  <p class="stack">Tech Stack: Flutter, Dart</p>
+  <ul>
+    <li><span lang="th">พัฒนาแอปพลิเคชันจำลองแพลตฟอร์มคาสิโนออนไลน์ด้วย Flutter เพื่อศึกษาแนวคิดการพัฒนาแอปพลิเคชัน</span><span lang="en">Built an online casino platform simulation app with Flutter to study app development concepts</span></li>
+    <li><span lang="th">ออกแบบหน้าจอและส่วนติดต่อผู้ใช้งาน (UI) ให้มีรูปแบบใกล้เคียงแพลตฟอร์มจริง</span><span lang="en">Designed screens and the user interface (UI) to closely resemble a real platform</span></li>
+    <li><span lang="th">จำลองรูปแบบการใช้งานภายในแอปพลิเคชัน โดยไม่มีระบบฝาก ถอน หรือโอนเงินจริง</span><span lang="en">Simulated in-app usage, with no real deposit, withdrawal, or money transfer</span></li>
+    <li><span lang="th">ผลิตวิดีโอโปรโมตเพื่อสาธิตแนวคิดและนำเสนอผลงาน</span><span lang="en">Produced a promotional video to demonstrate the concept and present the work</span></li>
+  </ul>
+
+  <h3>4. <span lang="th">ระบบจำแนกท่าทางมือด้วยปัญญาประดิษฐ์ (Hand Gesture Recognition)</span><span lang="en">AI-Based Hand Gesture Recognition System</span></h3>
+  <p class="stack">Tech Stack: Python, Anaconda, Jupyter Notebook, AI / Machine Learning, Image Processing</p>
+  <ul>
+    <li><span lang="th">เก็บรวบรวมและจัดทำชุดข้อมูล (Dataset) ด้วยตนเอง โดยบันทึกวิดีโอท่าทางมือด้วยกล้องความละเอียด 4K เพื่อนำมาใช้พัฒนาโมเดล AI</span><span lang="en">Built a dataset myself by recording hand-gesture videos with a 4K camera to develop an AI model</span></li>
+    <li><span lang="th">พัฒนาโปรแกรมสำหรับดึงภาพจากวิดีโอ (Frame Extraction) และคัดกรองภาพที่มีความคมชัด พร้อมแยกภาพที่เบลอออกจากชุดข้อมูล</span><span lang="en">Developed a Frame Extraction program to pull frames from video, keep sharp images, and separate blurry ones from the dataset</span></li>
+    <li><span lang="th">จัดเตรียมและประมวลผลข้อมูลภาพ (Data Preprocessing) ก่อนนำไปใช้ฝึกสอนโมเดลปัญญาประดิษฐ์</span><span lang="en">Prepared and processed image data (Data Preprocessing) before training the AI model</span></li>
+    <li><span lang="th">ฝึกสอนโมเดล Machine Learning สำหรับจำแนกท่าทางมือจากชุดข้อมูลที่จัดทำขึ้นเอง โดยใช้ Python ผ่านสภาพแวดล้อม Anaconda</span><span lang="en">Trained a Machine Learning model to classify hand gestures from the self-built dataset using Python in Anaconda</span></li>
+    <li><span lang="th">ทดสอบการทำงานของโมเดลด้วยข้อมูลภาพ เพื่อประเมินความสามารถในการจำแนกท่าทางมือ</span><span lang="en">Tested the model with image data to evaluate hand-gesture classification ability</span></li>
+  </ul>
+</section>
+<section>
+  <h2><span lang="th">กิจกรรมและการอบรม (ACTIVITIES &amp; CERTIFICATIONS)</span><span lang="en">ACTIVITIES &amp; CERTIFICATIONS</span></h2>
+  <ul>
+    <li><span class="when">[<span lang="th">2567</span><span lang="en">2024</span>]</span> <b><span lang="th">รางวัลชนะเลิศการแข่งขันแผนธุรกิจของ UBI</span><span lang="en">Winner, UBI Business Plan Competition</span></b> – <span lang="th">ได้รับรางวัลเงินสด 2,000 บาท จากการแข่งขันนำเสนอไอเดียแผนธุรกิจ</span><span lang="en">won a cash prize of 2,000 THB for presenting a business plan idea</span></li>
+    <li><span class="when">[<span lang="th">2567–2568</span><span lang="en">2024–2025</span>]</span> <b><span lang="th">ผู้ประกอบการร้านอาหารในงานเกษตรแฟร์</span><span lang="en">Food vendor at the Agricultural Fair</span></b> – <span lang="th">จำหน่ายสุกี้โรลและหมูกระทะแบบย่างพร้อมรับประทาน</span><span lang="en">sold sukiyaki rolls and ready-to-eat grilled pork (moo kratha)</span></li>
+    <li><span class="when">[<span lang="th">2569</span><span lang="en">2026</span>]</span> <b><span lang="th">รางวัลชนะเลิศการแข่งขัน Cyber Guardians</span><span lang="en">Winner, Cyber Guardians Competition</span></b> – <span lang="th">เข้าร่วมการแข่งขันพัฒนาสื่อแอนิเมชันด้วย AI เพื่อสร้างความตระหนักรู้เกี่ยวกับภัยคุกคามทางไซเบอร์</span><span lang="en">competed by developing AI-generated animation to raise awareness of cyber threats</span></li>
+    <li><span class="when">[<span lang="th">2569</span><span lang="en">2026</span>]</span> <b><span lang="th">ประธานฝ่ายศิลปะและวัฒนธรรม สโมสรนักศึกษา คณะวิทยาศาสตร์และเทคโนโลยี</span><span lang="en">President of Arts and Culture, Student Club, Faculty of Science and Technology</span></b> – <span lang="th">บริหารและดูแลทีมงาน ออกแบบโปสเตอร์และสื่อประชาสัมพันธ์ รับผิดชอบการจัดทำขบวนพาเหรดงานพะยอมเกมส์ รวมถึงผลิตและตัดต่อวิดีโอ</span><span lang="en">managed and led the team, designed posters and publicity media, led the Phayom Games parade, and produced and edited videos</span></li>
+  </ul>
+</section>
+</div>
+</div>
+<footer>© 2026 Nathanon Srimngkhol</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.lang button');
+  function setLang(l){
+    root.setAttribute('data-lang',l); root.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l))});
+    document.title=l==='th'?'ณฐนนทน์ ศรีมงคล – Online Resume':'Nathanon Srimngkhol – Online Resume';
+    try{localStorage.setItem('resume-lang',l)}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
+  var saved=null; try{saved=localStorage.getItem('resume-lang')}catch(e){}
+  setLang(saved==='en'?'en':'th');
+
+  // Profile photo: loads kuy.png next to this file; click to pick another image
+  var img=document.getElementById('photo');
+  var ph='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160"><rect width="160" height="160" fill="#2b4aa3"/><circle cx="80" cy="62" r="28" fill="#c7d7fe"/><path d="M24 160c0-34 25-56 56-56s56 22 56 56z" fill="#c7d7fe"/></svg>');
+  img.onerror=function(){img.onerror=null;img.src=ph};
+  var inp=document.createElement('input'); inp.type='file'; inp.accept='image/*';
+  inp.onchange=function(){var f=inp.files[0]; if(!f)return; var r=new FileReader(); r.onload=function(){img.src=r.result}; r.readAsDataURL(f)};
+  document.getElementById('photoBtn').addEventListener('click',function(){inp.click()});
+})();
+</script>
+</body>
+</html>
